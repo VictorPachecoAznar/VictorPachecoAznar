@@ -88,4 +88,4 @@ Packaged with Conda environments, a PyPI release, CI/CD and MkDocs documentation
 
 I'm a language enthusiast and currently study multiple languages:
 
-Catalan & Spanish (native) · English (C2, CPE) · German (C1) · French & Italian (advanced) · Chinese (lower intermediate)
+<img src="https://flagcdn.com/es.svg" width="22" alt="ES"> Catalan & Spanish (native) · <img src="https://flagcdn.com/gb.svg" width="22" alt="EN"> English (C2, CPE) · <img src="https://flagcdn.com/de.svg" width="22" alt="DE"> German (C1) · <img src="https://flagcdn.com/fr.svg" width="22" alt="FR"> French & <img src="https://flagcdn.com/it.svg" width="22" alt="IT"> Italian (advanced) · <img src="https://flagcdn.com/cn.svg" width="22" alt="ZH"> Chinese (lower intermediate)
